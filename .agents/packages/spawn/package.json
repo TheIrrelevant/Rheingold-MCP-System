@@ -1,0 +1,20 @@
+{
+  "name": "@rheingold/spawn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Provider-neutral subagent spawning for the rheingold MCP. Providers: Codex, Claude, google (agy).",
+  "exports": {
+    ".": "./src/index.ts",
+    "./codex": "./src/providers/codex.ts",
+    "./claude": "./src/providers/claude.ts",
+    "./agy": "./src/providers/agy.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "check:arch": "node --experimental-strip-types ../arch-check/src/cli.ts ."
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

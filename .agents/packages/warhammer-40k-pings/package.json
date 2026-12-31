@@ -1,0 +1,16 @@
+{
+  "name": "@rheingold/warhammer-40k-pings",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sound-only agent event pings for Claude Code, Codex and Cursor through the rheingold hook entry (hook.ts pings <host>). The voice pack is fetched per machine, never shipped.",
+  "scripts": {
+    "install-hooks": "sh install.sh",
+    "uninstall-hooks": "sh install.sh --uninstall",
+    "fetch": "sh fetch-pack.sh",
+    "test": "node --experimental-strip-types --test ../../mcp/rheingold/src/pings.test.ts",
+    "check:isolated": "node --experimental-strip-types --test ../../mcp/rheingold/src/rel-12.test.ts"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
